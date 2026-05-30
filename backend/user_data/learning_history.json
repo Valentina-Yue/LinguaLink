@@ -1,0 +1,540 @@
+{
+  "processed_articles": [
+    {
+      "path": "D:\\Dev\\LinguaLink\\backend\\test_data\\test_artikel.txt",
+      "processed_at": "2026-05-28T12:41:33.940206",
+      "stats": {
+        "new_words_count": 15,
+        "sentences_count": 4,
+        "grammar_count": 4,
+        "idioms_count": 2
+      }
+    },
+    {
+      "path": "D:\\Dev\\LinguaLink\\backend\\test_data\\test_artikel.txt",
+      "processed_at": "2026-05-28T16:47:37.726279",
+      "stats": {
+        "new_words_count": 13,
+        "sentences_count": 2,
+        "grammar_count": 3,
+        "idioms_count": 0
+      }
+    },
+    {
+      "path": "D:\\Dev\\LinguaLink\\backend\\test_data\\test_artikel.txt",
+      "processed_at": "2026-05-28T17:01:41.495654",
+      "stats": {
+        "new_words_count": 15,
+        "sentences_count": 3,
+        "grammar_count": 2,
+        "idioms_count": 1
+      }
+    },
+    {
+      "path": "D:\\Dev\\LinguaLink\\backend\\test_data\\test_artikel.txt",
+      "processed_at": "2026-05-28T19:54:53.923852",
+      "stats": {
+        "new_words_count": 18,
+        "sentences_count": 3,
+        "grammar_count": 2,
+        "idioms_count": 1
+      }
+    },
+    {
+      "path": "D:\\Dev\\LinguaLink\\backend\\test_data\\test_artikel.txt",
+      "processed_at": "2026-05-28T20:24:34.796586",
+      "stats": {
+        "new_words_count": 26,
+        "sentences_count": 3,
+        "grammar_count": 0,
+        "idioms_count": 0
+      }
+    },
+    {
+      "path": "D:\\Dev\\LinguaLink\\backend\\test_data\\test_artikel.txt",
+      "processed_at": "2026-05-28T21:06:19.252513",
+      "stats": {
+        "new_words_count": 15,
+        "sentences_count": 4,
+        "grammar_count": 2,
+        "idioms_count": 1
+      }
+    },
+    {
+      "path": "D:\\Dev\\LinguaLink\\backend\\test_data\\test_artikel.txt",
+      "processed_at": "2026-05-28T22:55:38.462718",
+      "stats": {
+        "new_words_count": 15,
+        "sentences_count": 4,
+        "grammar_count": 2,
+        "idioms_count": 1
+      }
+    },
+    {
+      "path": "D:\\Dev\\LinguaLink\\backend\\test_data\\test_artikel2.txt",
+      "processed_at": "2026-05-28T22:59:24.993787",
+      "stats": {
+        "new_words_count": 10,
+        "sentences_count": 4,
+        "grammar_count": 2,
+        "idioms_count": 1
+      }
+    },
+    {
+      "path": "D:\\Dev\\LinguaLink\\backend\\test_data\\test_artikel.txt",
+      "processed_at": "2026-05-28T23:10:03.929109",
+      "stats": {
+        "new_words_count": 16,
+        "sentences_count": 4,
+        "grammar_count": 2,
+        "idioms_count": 1
+      }
+    },
+    {
+      "path": "D:\\Dev\\LinguaLink\\backend\\test_data\\test_artikel2.txt",
+      "processed_at": "2026-05-28T23:13:33.077757",
+      "stats": {
+        "new_words_count": 7,
+        "sentences_count": 4,
+        "grammar_count": 2,
+        "idioms_count": 1
+      }
+    },
+    {
+      "path": "D:\\Dev\\LinguaLink\\backend\\test_data\\test_artikel.txt",
+      "processed_at": "2026-05-29T10:49:50.350296",
+      "stats": {
+        "new_words_count": 15,
+        "sentences_count": 4,
+        "grammar_count": 2,
+        "idioms_count": 1
+      }
+    },
+    {
+      "path": "D:\\Dev\\LinguaLink\\backend\\test_data\\test_artikel2.txt",
+      "processed_at": "2026-05-29T10:52:35.231988",
+      "stats": {
+        "new_words_count": 7,
+        "sentences_count": 4,
+        "grammar_count": 2,
+        "idioms_count": 1
+      }
+    },
+    {
+      "path": "D:\\Dev\\LinguaLink\\backend\\test_data\\test_artikel.txt",
+      "processed_at": "2026-05-29T13:12:01.445421",
+      "stats": {
+        "new_words_count": 12,
+        "sentences_count": 4,
+        "grammar_count": 2,
+        "idioms_count": 1
+      }
+    },
+    {
+      "path": "D:\\Dev\\LinguaLink\\backend\\test_data\\test_artikel2.txt",
+      "processed_at": "2026-05-29T13:14:42.253811",
+      "stats": {
+        "new_words_count": 8,
+        "sentences_count": 5,
+        "grammar_count": 2,
+        "idioms_count": 1
+      }
+    },
+    {
+      "path": "D:\\Dev\\LinguaLink\\backend\\test_data\\test_artikel.txt",
+      "processed_at": "2026-05-29T14:40:47.848715",
+      "stats": {
+        "new_words_count": 13,
+        "sentences_count": 3,
+        "grammar_count": 2,
+        "idioms_count": 1
+      }
+    },
+    {
+      "path": "D:\\Dev\\LinguaLink\\backend\\test_data\\test_artikel2.txt",
+      "processed_at": "2026-05-29T14:43:38.690543",
+      "stats": {
+        "new_words_count": 8,
+        "sentences_count": 4,
+        "grammar_count": 2,
+        "idioms_count": 1
+      }
+    },
+    {
+      "path": "D:\\Dev\\LinguaLink\\backend\\test_data\\test_artikel.txt",
+      "processed_at": "2026-05-29T15:18:41.085233",
+      "stats": {
+        "new_words_count": 12,
+        "sentences_count": 3,
+        "grammar_count": 2,
+        "idioms_count": 1
+      }
+    },
+    {
+      "path": "D:\\Dev\\LinguaLink\\backend\\test_data\\test_artikel2.txt",
+      "processed_at": "2026-05-29T15:21:31.331021",
+      "stats": {
+        "new_words_count": 9,
+        "sentences_count": 4,
+        "grammar_count": 2,
+        "idioms_count": 1
+      }
+    },
+    {
+      "path": "D:\\Dev\\LinguaLink\\backend\\test_data\\test_artikel.txt",
+      "processed_at": "2026-05-29T20:45:17.471714",
+      "stats": {
+        "new_words_count": 13,
+        "sentences_count": 4,
+        "grammar_count": 2,
+        "idioms_count": 1
+      }
+    },
+    {
+      "path": "D:\\Dev\\LinguaLink\\backend\\test_data\\test_artikel2.txt",
+      "processed_at": "2026-05-29T20:47:32.137820",
+      "stats": {
+        "new_words_count": 8,
+        "sentences_count": 4,
+        "grammar_count": 2,
+        "idioms_count": 1
+      }
+    },
+    {
+      "path": "D:\\Dev\\LinguaLink\\backend\\test_data\\test_artikel.txt",
+      "processed_at": "2026-05-29T20:56:29.621793",
+      "stats": {
+        "new_words_count": 15,
+        "sentences_count": 4,
+        "grammar_count": 2,
+        "idioms_count": 1
+      }
+    },
+    {
+      "path": "D:\\Dev\\LinguaLink\\backend\\test_data\\test_artikel2.txt",
+      "processed_at": "2026-05-29T20:59:03.176594",
+      "stats": {
+        "new_words_count": 10,
+        "sentences_count": 4,
+        "grammar_count": 2,
+        "idioms_count": 1
+      }
+    },
+    {
+      "path": "D:\\Dev\\LinguaLink\\backend\\test_data\\test_artikel.txt",
+      "processed_at": "2026-05-29T21:13:26.248013",
+      "stats": {
+        "new_words_count": 17,
+        "sentences_count": 4,
+        "grammar_count": 2,
+        "idioms_count": 1
+      }
+    },
+    {
+      "path": "D:\\Dev\\LinguaLink\\backend\\test_data\\test_artikel2.txt",
+      "processed_at": "2026-05-29T21:16:09.651709",
+      "stats": {
+        "new_words_count": 9,
+        "sentences_count": 4,
+        "grammar_count": 0,
+        "idioms_count": 0
+      }
+    },
+    {
+      "path": "D:\\Dev\\LinguaLink\\backend\\test_data\\test_artikel.txt",
+      "processed_at": "2026-05-29T21:36:02.992159",
+      "stats": {
+        "new_words_count": 19,
+        "sentences_count": 3,
+        "grammar_count": 2,
+        "idioms_count": 1
+      }
+    },
+    {
+      "path": "D:\\Dev\\LinguaLink\\backend\\test_data\\test_artikel2.txt",
+      "processed_at": "2026-05-29T21:38:50.561143",
+      "stats": {
+        "new_words_count": 9,
+        "sentences_count": 4,
+        "grammar_count": 2,
+        "idioms_count": 1
+      }
+    },
+    {
+      "path": "D:\\Dev\\LinguaLink\\backend\\test_data\\test_artikel.txt",
+      "processed_at": "2026-05-29T21:53:48.841392",
+      "stats": {
+        "new_words_count": 16,
+        "sentences_count": 4,
+        "grammar_count": 2,
+        "idioms_count": 1
+      }
+    },
+    {
+      "path": "D:\\Dev\\LinguaLink\\backend\\test_data\\test_artikel2.txt",
+      "processed_at": "2026-05-29T21:56:15.962487",
+      "stats": {
+        "new_words_count": 8,
+        "sentences_count": 4,
+        "grammar_count": 2,
+        "idioms_count": 1
+      }
+    },
+    {
+      "path": "D:\\Dev\\LinguaLink\\backend\\test_data\\test_artikel.txt",
+      "processed_at": "2026-05-29T22:03:25.721784",
+      "stats": {
+        "new_words_count": 18,
+        "sentences_count": 4,
+        "grammar_count": 2,
+        "idioms_count": 1
+      }
+    },
+    {
+      "path": "D:\\Dev\\LinguaLink\\backend\\test_data\\test_artikel2.txt",
+      "processed_at": "2026-05-29T22:06:08.227881",
+      "stats": {
+        "new_words_count": 10,
+        "sentences_count": 4,
+        "grammar_count": 2,
+        "idioms_count": 1
+      }
+    },
+    {
+      "path": "D:\\Dev\\LinguaLink\\backend\\test_data\\test_artikel.txt",
+      "processed_at": "2026-05-29T23:05:02.041463",
+      "stats": {
+        "new_words_count": 12,
+        "sentences_count": 3,
+        "grammar_count": 2,
+        "idioms_count": 1
+      }
+    },
+    {
+      "path": "D:\\Dev\\LinguaLink\\backend\\test_data\\test_artikel2.txt",
+      "processed_at": "2026-05-29T23:07:33.241119",
+      "stats": {
+        "new_words_count": 7,
+        "sentences_count": 4,
+        "grammar_count": 2,
+        "idioms_count": 1
+      }
+    },
+    {
+      "path": "D:\\Dev\\LinguaLink\\backend\\test_data\\test_artikel.txt",
+      "processed_at": "2026-05-29T23:14:19.554575",
+      "stats": {
+        "new_words_count": 18,
+        "sentences_count": 3,
+        "grammar_count": 2,
+        "idioms_count": 1
+      }
+    },
+    {
+      "path": "D:\\Dev\\LinguaLink\\backend\\test_data\\test_artikel2.txt",
+      "processed_at": "2026-05-29T23:17:02.193892",
+      "stats": {
+        "new_words_count": 9,
+        "sentences_count": 4,
+        "grammar_count": 2,
+        "idioms_count": 1
+      }
+    },
+    {
+      "path": "D:\\Dev\\LinguaLink\\backend\\test_data\\test_artikel.txt",
+      "processed_at": "2026-05-30T09:37:08.876712",
+      "stats": {
+        "new_words_count": 14,
+        "sentences_count": 3,
+        "grammar_count": 2,
+        "idioms_count": 1
+      }
+    },
+    {
+      "path": "D:\\Dev\\LinguaLink\\backend\\test_data\\test_artikel2.txt",
+      "processed_at": "2026-05-30T09:39:16.297459",
+      "stats": {
+        "new_words_count": 7,
+        "sentences_count": 4,
+        "grammar_count": 2,
+        "idioms_count": 1
+      }
+    },
+    {
+      "path": "D:\\Dev\\LinguaLink\\backend\\test_data\\test_artikel.txt",
+      "processed_at": "2026-05-30T09:50:16.551505",
+      "stats": {
+        "new_words_count": 16,
+        "sentences_count": 4,
+        "grammar_count": 2,
+        "idioms_count": 1
+      }
+    },
+    {
+      "path": "D:\\Dev\\LinguaLink\\backend\\test_data\\test_artikel2.txt",
+      "processed_at": "2026-05-30T09:52:16.033834",
+      "stats": {
+        "new_words_count": 9,
+        "sentences_count": 4,
+        "grammar_count": 2,
+        "idioms_count": 1
+      }
+    },
+    {
+      "path": "D:\\Dev\\LinguaLink\\backend\\test_data\\test_artikel.txt",
+      "processed_at": "2026-05-30T11:11:58.476662",
+      "stats": {
+        "new_words_count": 14,
+        "sentences_count": 3,
+        "grammar_count": 2,
+        "idioms_count": 1
+      }
+    },
+    {
+      "path": "D:\\Dev\\LinguaLink\\backend\\test_data\\test_artikel2.txt",
+      "processed_at": "2026-05-30T11:13:43.263903",
+      "stats": {
+        "new_words_count": 5,
+        "sentences_count": 3,
+        "grammar_count": 2,
+        "idioms_count": 1
+      }
+    },
+    {
+      "path": "D:\\Dev\\LinguaLink\\backend\\test_data\\test_artikel.txt",
+      "processed_at": "2026-05-30T11:32:21.044310",
+      "stats": {
+        "new_words_count": 15,
+        "sentences_count": 4,
+        "grammar_count": 2,
+        "idioms_count": 1
+      }
+    },
+    {
+      "path": "D:\\Dev\\LinguaLink\\backend\\test_data\\test_artikel2.txt",
+      "processed_at": "2026-05-30T11:34:33.165714",
+      "stats": {
+        "new_words_count": 5,
+        "sentences_count": 4,
+        "grammar_count": 2,
+        "idioms_count": 1
+      }
+    },
+    {
+      "path": "D:\\Dev\\LinguaLink\\backend\\lingualink_vault\\Inbox\\Homöopathie wirkt bei 9 von 10 Schwägerinnen eines alten Schulfreunds einer Bekannten.md",
+      "processed_at": "2026-05-30T14:37:46.251085",
+      "stats": {
+        "new_words_count": 9,
+        "sentences_count": 4,
+        "grammar_count": 2,
+        "idioms_count": 0
+      }
+    },
+    {
+      "path": "D:\\Dev\\LinguaLink\\backend\\lingualink_vault\\Inbox\\Homöopathie wirkt bei 9 von 10 Schwägerinnen eines alten Schulfreunds einer Bekannten.md",
+      "processed_at": "2026-05-30T16:15:50.685294",
+      "stats": {
+        "new_words_count": 10,
+        "sentences_count": 10,
+        "grammar_count": 2,
+        "idioms_count": 1
+      }
+    },
+    {
+      "path": "D:\\Dev\\LinguaLink\\backend\\lingualink_vault\\Inbox\\In diesem neuen Geheim-Chat bei Whatsapp können Sie Ihre Geheimnisse besprechen.md",
+      "processed_at": "2026-05-30T16:29:32.738202",
+      "stats": {
+        "new_words_count": 21,
+        "sentences_count": 9,
+        "grammar_count": 2,
+        "idioms_count": 1
+      }
+    },
+    {
+      "path": "D:\\Dev\\LinguaLink\\backend\\lingualink_vault\\Inbox\\Homöopathie wirkt bei 9 von 10 Schwägerinnen eines alten Schulfreunds einer Bekannten.md",
+      "processed_at": "2026-05-30T16:36:54.057052",
+      "stats": {
+        "new_words_count": 23,
+        "sentences_count": 8,
+        "grammar_count": 2,
+        "idioms_count": 0
+      }
+    },
+    {
+      "path": "D:\\Dev\\LinguaLink\\backend\\lingualink_vault\\Inbox\\In diesem neuen Geheim-Chat bei Whatsapp können Sie Ihre Geheimnisse besprechen.md",
+      "processed_at": "2026-05-30T16:38:56.335370",
+      "stats": {
+        "new_words_count": 8,
+        "sentences_count": 3,
+        "grammar_count": 2,
+        "idioms_count": 1
+      }
+    },
+    {
+      "path": "D:\\Dev\\LinguaLink\\backend\\lingualink_vault\\Inbox\\Homöopathie wirkt bei 9 von 10 Schwägerinnen eines alten Schulfreunds einer Bekannten.md",
+      "processed_at": "2026-05-30T17:07:24.840195",
+      "stats": {
+        "new_words_count": 8,
+        "sentences_count": 3,
+        "grammar_count": 2,
+        "idioms_count": 1
+      }
+    },
+    {
+      "path": "D:\\Dev\\LinguaLink\\backend\\lingualink_vault\\Inbox\\In diesem neuen Geheim-Chat bei Whatsapp können Sie Ihre Geheimnisse besprechen.md",
+      "processed_at": "2026-05-30T17:09:30.567512",
+      "stats": {
+        "new_words_count": 7,
+        "sentences_count": 3,
+        "grammar_count": 2,
+        "idioms_count": 1
+      }
+    },
+    {
+      "path": "D:\\Dev\\LinguaLink\\backend\\lingualink_vault\\Inbox\\In diesem neuen Geheim-Chat bei Whatsapp können Sie Ihre Geheimnisse besprechen.md",
+      "processed_at": "2026-05-30T17:12:55.286047",
+      "stats": {
+        "new_words_count": 10,
+        "sentences_count": 3,
+        "grammar_count": 2,
+        "idioms_count": 1
+      }
+    },
+    {
+      "path": "D:\\Dev\\LinguaLink\\backend\\lingualink_vault\\Inbox\\Homöopathie wirkt bei 9 von 10 Schwägerinnen eines alten Schulfreunds einer Bekannten.md",
+      "processed_at": "2026-05-30T17:33:15.705418",
+      "stats": {
+        "new_words_count": 8,
+        "sentences_count": 3,
+        "grammar_count": 2,
+        "idioms_count": 0
+      }
+    },
+    {
+      "path": "D:\\Dev\\LinguaLink\\backend\\lingualink_vault\\Inbox\\In diesem neuen Geheim-Chat bei Whatsapp können Sie Ihre Geheimnisse besprechen.md",
+      "processed_at": "2026-05-30T17:35:53.709612",
+      "stats": {
+        "new_words_count": 10,
+        "sentences_count": 4,
+        "grammar_count": 2,
+        "idioms_count": 1
+      }
+    }
+  ],
+  "total_annotations": 0,
+  "daily_stats": {
+    "2026-05-28": {
+      "articles": 10,
+      "new_words": 150
+    },
+    "2026-05-29": {
+      "articles": 24,
+      "new_words": 282
+    },
+    "2026-05-30": {
+      "articles": 18,
+      "new_words": 199
+    }
+  },
+  "last_article_date": "2026-05-30"
+}

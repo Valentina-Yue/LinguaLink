@@ -1,0 +1,214 @@
+{
+  "main": {
+    "id": "5bcde718a2796d5b",
+    "type": "split",
+    "children": [
+      {
+        "id": "3eeb79fe001de47a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1def3a291cd3fb4f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Woerter/Wort_verblüffend.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Wort_verblüffend"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "faca08a4917a5f32",
+    "type": "split",
+    "children": [
+      {
+        "id": "26ae570cec4d8fe6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "be0b75f4b9678b5f",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "dabc2fecc41723c7",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "2c148a6374ab9209",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "4fe45c26596626b3",
+    "type": "split",
+    "children": [
+      {
+        "id": "db9cbda95ffdc27d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5cd57b07c20b6015",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "反向链接"
+            }
+          },
+          {
+            "id": "2dfc7aad0cbb3aa8",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
+            }
+          },
+          {
+            "id": "ea5c7638eae01fd1",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "4ea886e620f07560",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "653883a78f1898b9",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false,
+      "templater-obsidian:Templater": false
+    }
+  },
+  "active": "1def3a291cd3fb4f",
+  "lastOpenFiles": [
+    "Quellen/Quelle_Homöopathie wirkt bei 9 von 10 Schwägerinnen eines alten Schulfreunds einer Bekannten.md",
+    "Woerter/Wort_zeitnah.md",
+    "Woerter/Wort_schütteln.md",
+    "Woerter/Wort_Rohfassung.md",
+    "Woerter/Wort_Magie.md",
+    "Woerter/Wort_Bekannte.md",
+    "Saetze/Satz_Zuvor sollen die einzelnen Buc.md",
+    "Saetze/Satz_Dass ausgerechnet Meta mit Pri.md",
+    "Saetze/Satz_Das Ergebnis war verblüffend_ .md",
+    "Saetze/Satz_Bei Künstlicher Intelligenz fü.md",
+    "Saetze/Satz_Auch 87 Prozent aller Großtant.md",
+    "Quellen/Quelle_test_artikel2.md",
+    "Archiv/In diesem neuen Geheim-Chat bei Whatsapp können Sie Ihre Geheimnisse besprechen.md",
+    "Archiv/Homöopathie wirkt bei 9 von 10 Schwägerinnen eines alten Schulfreunds einer Bekannten.md",
+    "Saetze/Satz_Es geht nicht darum, jeden Mom.md",
+    "Saetze/Satz_Immerhin haben 91 Prozent alle.md",
+    "Saetze/Satz_Man muss noch Chaos in sich ha.md",
+    "Saetze/Satz_Wer achtsam durchs Leben geht,.md",
+    "Templates/ProcessArticle.md",
+    "Inbox/In diesem neuen Geheim-Chat bei Whatsapp können Sie Ihre Geheimnisse besprechen.md",
+    "Untitled.md",
+    "Inbox/Homöopathie wirkt bei 9 von 10 Schwägerinnen eines alten Schulfreunds einer Bekannten.md",
+    "Templates/新建 文本文档.txt",
+    "Templates",
+    "新建文件夹",
+    "Woerter/Wort_Homöopathie.md",
+    "Inbox"
+  ]
+}

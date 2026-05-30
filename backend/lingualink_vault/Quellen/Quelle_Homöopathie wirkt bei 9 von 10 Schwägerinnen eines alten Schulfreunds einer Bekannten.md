@@ -1,0 +1,13 @@
+Studie: **[[Wort_Homöopathie|Homöopathie]]** [[Wort_Homöopathie|📖]] wirkt bei 9 von 10 **Schwägerinnen** [[Wort_Schwägerin|📖]] eines alten [[Wort_Schulfreund|Schulfreunds]] einer **[[Wort_Bekannte|Bekannten]]** [[Wort_Bekannte|📖]]
+
+29.5.26
+
+Hamburg (dpo) - Wenn es um ihre Gesundheit geht, wenden [[Wort_sich offenbaren|sich]] immer mehr Menschen der [[Wort_Homöopathie|Homöopathie]] zu – zu Recht, wie nun eine Studie des Samuel-Hahnemann-Instituts für [[Wort_Homöopathie|Homöopathie]] in Hamburg zeigt. Die Forscher konnten erstmals **[[Wort_nachweisen|nachweisen]]** [[Wort_nachweisen|📖]], dass [[Wort_Homöopathie|Homöopathie]] bei neun von zehn Schwägerinnen eines alten [[Wort_Schulfreund|Schulfreunds]] einer [[Wort_Bekannte|Bekannten]] tatsächlich [[Wort_wirksam|wirksam]] ist.
+
+Im Gegensatz zu herkömmlichen wissenschaftlichen Studien, bei denen zwei oder mehr Probandengruppen anhand klar feststellbarer Ergebnisse miteinander verglichen werden, befragten die Hamburger Forscher die rund 300 Teilnehmer aussschließlich nach Erfahrungen in ihrem erweiterten Bekanntenkreis.
+
+"Das Ergebnis war **[[Wort_verblüffend|verblüffend]]** [[Wort_verblüffend|📖]]: [[Wort_Homöopathie|Homöopathie]] ist [[Wort_wirksam|wirksamer]] als herkömmliche Medizin", erklärt Studienleiterin Dr. hom. Teresa Schwöbel stolz. "Immerhin haben 91 Prozent aller Schwägerinnen eines alten [[Wort_Schulfreund|Schulfreunds]] einer [[Wort_Bekannte|Bekannten]] positive Erfahrungen mit [[Wort_Homöopathie|Homöopathie]] gemacht." Auch 87 Prozent aller Großtanten vom [[Wort_Nachbar|Nachbarn]] zwei Häuser weiter konnten mithilfe von [[Wort_Homöopathie|Homöopathie]] selbst schwerste Krankheiten wie Zuckermangel oder Hypochondrie heilen.
+
+Doch damit nicht genug: Die Wirksamkeit der Alternativmedizin werde auch dadurch belegt, dass homöopathische Präparate selbst kranken Tieren helfen. Über 92 Prozent aller [[Wort_Cousine|Cousinen]] eines ehemaligen [[Wort_Arbeitskollege|Arbeitskollegen]] konnten [[Wort_bestätigen|bestätigen]], dass ihr Pferd wiehernd [[Wort_nicken|nickte]], sobald das Tier nach der [[Wort_Einnahme|Einnahme]] eines [[Wort_Sack|Sacks]] **[[Wort_Globuli|Globuli]]** [[Wort_Globuli|📖]] gefragt wurde, ob es [[Wort_sich offenbaren|sich]] besser fühle.
+
+Die achtseitige **[[Wort_Rohfassung|Rohfassung]]** [[Wort_Rohfassung|📖]] der Studie soll nun [[Wort_zeitnah|zeitnah]] in einem alternativ­wissenschaftlichen [[Wort_Verlag|Verlag]] [[Wort_publizieren|publiziert]] werden. Zuvor sollen die einzelnen [[Wort_Buchstabe|Buchstaben]] jedoch noch auf 80.000 Seiten [[Wort_verteilen|verteilt]] (D4) und anschließend 200-mal **[[Wort_schütteln|geschüttelt]]** [[Wort_schütteln|📖]] werden. "Sonst stimmt die Studie [[Wort_inhaltlich|inhaltlich]] nicht", so Schwöbel.

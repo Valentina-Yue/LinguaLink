@@ -1,0 +1,28 @@
+{
+  "obsidian-shellcommands:shell-command-nl8q8d4v8e": [
+    {
+      "modifiers": [
+        "Mod"
+      ],
+      "key": "Y"
+    }
+  ],
+  "obsidian-shellcommands:shell-command-it6dx5kp31": [
+    {
+      "modifiers": [
+        "Alt",
+        "Mod"
+      ],
+      "key": "Y"
+    }
+  ],
+  "templater-obsidian:create-Templates/ProcessArticle.md": [
+    {
+      "modifiers": [
+        "Alt",
+        "Mod"
+      ],
+      "key": "Y"
+    }
+  ]
+}

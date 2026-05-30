@@ -1,0 +1,43 @@
+{
+  "command_timeout": 120000,
+  "templates_folder": "Templates",
+  "templates_pairs": [
+    [
+      "deutsch",
+      "cmd.exe /c \"D:\\Dev\\LinguaLink\\backend\\venv\\Scripts\\python.exe\" \"D:\\Dev\\LinguaLink\\backend\\trigger.py\" \"{{file_path:absolute}}\""
+    ]
+  ],
+  "trigger_on_file_creation": false,
+  "auto_jump_to_cursor": false,
+  "enable_system_commands": true,
+  "shell_path": "C:\\Windows\\System32\\cmd.exe",
+  "user_scripts_folder": "",
+  "enable_folder_templates": true,
+  "folder_templates": [
+    {
+      "folder": "",
+      "template": ""
+    }
+  ],
+  "enable_file_templates": false,
+  "file_templates": [
+    {
+      "regex": ".*",
+      "template": ""
+    }
+  ],
+  "syntax_highlighting": true,
+  "syntax_highlighting_mobile": false,
+  "enabled_templates_hotkeys": [
+    "Templates/ProcessArticle.md"
+  ],
+  "startup_templates": [
+    ""
+  ],
+  "intellisense_render": 1,
+  "ignore_folders_on_creation": [
+    {
+      "folder": ""
+    }
+  ]
+}

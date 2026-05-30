@@ -1,0 +1,242 @@
+{
+  "new_words": [
+    {
+      "word": "der Geheim-Chat",
+      "context_form": "Geheim-Chat",
+      "context_sentence": "In diesem neuen Geheim-Chat bei Whatsapp können Sie Ihre Geheimnisse besprechen.",
+      "meaning_in_context": "秘密聊天，一种加密或私密的聊天模式",
+      "pos": "n.",
+      "gender": "der",
+      "plural": "Geheim-Chats",
+      "cefr_level": "B1",
+      "is_high_value": false,
+      "etymology": "Geheim(秘密)+Chat(聊天)→秘密的对话空间",
+      "cultural_note": "德语中Geheim-前缀常用于强调隐私和保密性，反映德国人对数据保护的重视",
+      "closest_en_equivalent": "private chat or secret chat",
+      "synonym_matrix": [{"word":"der Privatchat","difference":"更强调个人性而非保密性","when_to_use":"日常对话中更常用"}],
+      "common_mistakes_chinese": "误写成Geheimchat（无连字符），但复合词中连字符可省略，标准写法是Geheimchat",
+      "extra_example": {"de":"Der Geheim-Chat löscht Nachrichten automatisch nach dem Lesen.","zh":"秘密聊天会在阅读后自动删除消息。"}
+    },
+    {
+      "word": "preisgeben",
+      "context_form": "preisgeben",
+      "context_sentence": "Gegenüber KI-Chatbots geben manche Menschen ihre intimsten Gedanken preis.",
+      "meaning_in_context": "泄露，透露（秘密或隐私）",
+      "pos": "v.",
+      "gender": null,
+      "plural": null,
+      "cefr_level": "B2",
+      "is_high_value": true,
+      "etymology": "Preis(价格)+geben(给)→字面意为'给出价格'，引申为'暴露、放弃'",
+      "cultural_note": "德语中preisgeben带有被动和牺牲的意味，暗示透露隐私是一种损失",
+      "closest_en_equivalent": "to reveal or disclose (often reluctantly)",
+      "synonym_matrix": [{"word":"verraten","difference":"更强调背叛或出卖","when_to_use":"用于机密或信任被破坏的场合"}],
+      "common_mistakes_chinese": "误用为'geben preis'，但可分动词在从句中应连写：...die sie preisgeben",
+      "extra_example": {"de":"Er gab sein Geheimnis unter Druck preis.","zh":"他在压力下泄露了秘密。"},
+      "verb_conjugation": "er gibt preis, gab preis, hat preisgegeben"
+    },
+    {
+      "word": "der Dorn im Auge",
+      "context_form": "Dorn im Auge",
+      "context_sentence": "Vielen Whatsapp-Nutzern scheint der aufgezwungene Chat mit Meta AI eher ein Dorn im Auge zu sein.",
+      "meaning_in_context": "眼中钉，令人讨厌或恼火的事物",
+      "pos": "idiom",
+      "gender": "der",
+      "plural": "Dornen im Auge",
+      "cefr_level": "B2",
+      "is_high_value": true,
+      "etymology": "Dorn(刺)+Auge(眼睛)→眼睛里的刺，比喻持续的痛苦或烦恼",
+      "cultural_note": "德语中身体部位常用来表达情感，Auge象征敏感和脆弱",
+      "closest_en_equivalent": "a thorn in one's side",
+      "synonym_matrix": [{"word":"ein Ärgernis","difference":"更中性，指烦人的事而非人","when_to_use":"描述事件或情况"}],
+      "common_mistakes_chinese": "误用为'Dorn im Auge sein'，但正确结构是'jemandem ein Dorn im Auge sein'",
+      "extra_example": {"de":"Die ständigen Werbeanrufe sind ihm ein Dorn im Auge.","zh":"不断的推销电话让他非常恼火。"}
+    },
+    {
+      "word": "ausrollen",
+      "context_form": "ausgerollt",
+      "context_sentence": "Der Modus steht ab sofort für erste Nutzer zur Verfügung, wird dann in Wellen über mehrere Monate ausgerollt.",
+      "meaning_in_context": "逐步推出，分阶段实施",
+      "pos": "v.",
+      "gender": null,
+      "plural": null,
+      "cefr_level": "B2",
+      "is_high_value": true,
+      "etymology": "aus(向外)+rollen(滚动)→像卷轴一样展开，比喻逐步推广",
+      "cultural_note": "德语中ausrollen常用于技术或产品发布，强调过程的渐进性",
+      "closest_en_equivalent": "to roll out (gradually)",
+      "synonym_matrix": [{"word":"einführen","difference":"更正式，指首次引入","when_to_use":"用于新产品或政策"}],
+      "common_mistakes_chinese": "误用为'ausrollen'的完成时是'hat ausgerollt'，但此处是被动语态'wird ausgerollt'",
+      "extra_example": {"de":"Die neue Software wird weltweit ausgerollt.","zh":"这款新软件正在全球范围内逐步推出。"},
+      "verb_conjugation": "er rollt aus, rollte aus, hat ausgerollt"
+    },
+    {
+      "word": "abschirmen",
+      "context_form": "abgeschirmten",
+      "context_sentence": "Nach Angaben des Konzerns laufen die Gespräche dabei in einer speziell abgeschirmten Umgebung.",
+      "meaning_in_context": "屏蔽，隔离（保护隐私或安全）",
+      "pos": "v.",
+      "gender": null,
+      "plural": null,
+      "cefr_level": "B2",
+      "is_high_value": true,
+      "etymology": "ab(离开)+Schirm(屏障)→用屏障隔开，引申为保护",
+      "cultural_note": "德语中abschirmen常用于技术语境，强调主动防御而非被动隐藏",
+      "closest_en_equivalent": "to shield or isolate (for protection)",
+      "synonym_matrix": [{"word":"schützen","difference":"更通用，指一般保护","when_to_use":"用于人身或财产安全"}],
+      "common_mistakes_chinese": "误用为'abschirmen'的过去分词是'abgeschirmt'，但形容词变格为'abgeschirmten'",
+      "extra_example": {"de":"Der Raum ist gegen elektromagnetische Strahlung abgeschirmt.","zh":"这个房间被屏蔽了电磁辐射。"},
+      "verb_conjugation": "er schirmt ab, schirmte ab, hat abgeschirmt"
+    },
+    {
+      "word": "die Privatsphäre",
+      "context_form": "Privatsphäre",
+      "context_sentence": "Um noch mehr Privatsphäre zu erzeugen, verschwinden die Chats zudem standardmäßig.",
+      "meaning_in_context": "隐私，私人空间",
+      "pos": "n.",
+      "gender": "die",
+      "plural": "Privatsphären",
+      "cefr_level": "B1",
+      "is_high_value": true,
+      "etymology": "privat(私人的)+Sphäre(领域)→私人领域，源自拉丁语privatus",
+      "cultural_note": "德国文化中Privatsphäre是核心价值，法律严格保护，反映在数据保护法规中",
+      "closest_en_equivalent": "privacy or personal space",
+      "synonym_matrix": [{"word":"die Intimsphäre","difference":"更强调亲密和敏感","when_to_use":"用于情感或身体隐私"}],
+      "common_mistakes_chinese": "误写为'Privatsphäre'（正确），但常错拼为'Privatsphäre'（多一个s）",
+      "extra_example": {"de":"Die Privatsphäre der Nutzer muss respektiert werden.","zh":"用户的隐私必须得到尊重。"}
+    },
+    {
+      "word": "die Ironie",
+      "context_form": "Ironie",
+      "context_sentence": "Dass ausgerechnet Meta mit Privatsphäre wirbt, entbehrt nicht einer gewissen Ironie.",
+      "meaning_in_context": "讽刺，反讽（情境或言语中的矛盾）",
+      "pos": "n.",
+      "gender": "die",
+      "plural": "Ironien",
+      "cefr_level": "B2",
+      "is_high_value": true,
+      "etymology": "源自希腊语eironeia，意为'假装无知'，后演变为反讽",
+      "cultural_note": "德语中Ironie常用于文学和日常对话，反映德国人喜欢用矛盾表达批判",
+      "closest_en_equivalent": "irony (situational or verbal)",
+      "synonym_matrix": [{"word":"der Sarkasmus","difference":"更尖锐和刻薄","when_to_use":"用于直接嘲讽"}],
+      "common_mistakes_chinese": "误用Ironie为'讽刺'，但德语中Ironie更中性，Sarkasmus更负面",
+      "extra_example": {"de":"Die Ironie des Schicksals wollte es, dass er ausgerechnet an dem Tag krank wurde.","zh":"命运的讽刺在于，他偏偏在那天生病了。"}
+    },
+    {
+      "word": "der Konzern",
+      "context_form": "Konzern",
+      "context_sentence": "Der Konzern kann die Chats mitlesen.",
+      "meaning_in_context": "大型企业集团，康采恩",
+      "pos": "n.",
+      "gender": "der",
+      "plural": "Konzerne",
+      "cefr_level": "B1",
+      "is_high_value": false,
+      "etymology": "源自拉丁语concernere，意为'涉及'，后指联合企业",
+      "cultural_note": "德语中Konzern常带有负面色彩，暗示权力和控制的集中",
+      "closest_en_equivalent": "corporation or conglomerate",
+      "synonym_matrix": [{"word":"das Unternehmen","difference":"更中性，指一般企业","when_to_use":"用于所有类型公司"}],
+      "common_mistakes_chinese": "误用Konzern为'公司'，但特指大型集团，小公司应用Firma或Unternehmen",
+      "extra_example": {"de":"Der Konzern erzielte im letzten Jahr Rekordgewinne.","zh":"这家集团去年创下了利润纪录。"}
+    },
+    {
+      "word": "die Sitzung",
+      "context_form": "Sitzung",
+      "context_sentence": "Wer darauf tippt, startet eine private Sitzung mit dem Assistenten.",
+      "meaning_in_context": "会话，会议（技术语境中指一次交互）",
+      "pos": "n.",
+      "gender": "die",
+      "plural": "Sitzungen",
+      "cefr_level": "B1",
+      "is_high_value": false,
+      "etymology": "sitzen(坐)+-ung→坐在一起，引申为会议或会话",
+      "cultural_note": "德语中Sitzung在技术语境中借用了会议的含义，强调持续性和交互",
+      "closest_en_equivalent": "session (in computing or meetings)",
+      "synonym_matrix": [{"word":"die Besprechung","difference":"更正式，指工作讨论","when_to_use":"用于商务会议"}],
+      "common_mistakes_chinese": "误用Sitzung为'会议'，但技术语境中更常用Session（英语借词）",
+      "extra_example": {"de":"Die Sitzung wurde nach einer Stunde beendet.","zh":"会话在一小时后结束。"}
+    },
+    {
+      "word": "die Verschlüsselung",
+      "context_form": "Verschlüsselung",
+      "context_sentence": "KI-Funktionen sollen genutzt werden können, ohne die Ende-zu-Ende-Verschlüsselung des Messengers aufzuweichen.",
+      "meaning_in_context": "加密（技术过程）",
+      "pos": "n.",
+      "gender": "die",
+      "plural": "Verschlüsselungen",
+      "cefr_level": "B2",
+      "is_high_value": true,
+      "etymology": "ver-(加强)+Schlüssel(钥匙)+-ung→上锁的过程，比喻加密",
+      "cultural_note": "德语中Verschlüsselung是技术术语，反映德国对数据安全的严谨态度",
+      "closest_en_equivalent": "encryption",
+      "synonym_matrix": [{"word":"die Kodierung","difference":"更通用，指编码而非加密","when_to_use":"用于非安全语境"}],
+      "common_mistakes_chinese": "误写为'Verschlüsselung'（正确），但常错拼为'Verschlüsselung'（少一个s）",
+      "extra_example": {"de":"Die Ende-zu-Ende-Verschlüsselung schützt Ihre Nachrichten.","zh":"端到端加密保护您的消息。"}
+    }
+  ],
+  "highlighted_sentences": [
+    {
+      "sentence": "In diesem neuen Geheim-Chat bei Whatsapp können Sie Ihre Geheimnisse besprechen.",
+      "type": "headline",
+      "beauty_analysis": "标题用Geheim-Chat和Geheimnisse形成同源重复，强化秘密主题，简洁有力。",
+      "thinking_pattern": "德语倾向用复合词创造新概念，Geheim-Chat将抽象概念具体化。",
+      "emotional_tone": "神秘的邀请",
+      "can_be_memorized": true,
+      "imitation_example": "In diesem neuen Lernraum können Sie Ihre Ideen entwickeln."
+    },
+    {
+      "sentence": "Vielen Whatsapp-Nutzern scheint der aufgezwungene Chat mit Meta AI eher ein Dorn im Auge zu sein.",
+      "type": "metaphor",
+      "beauty_analysis": "Dorn im Auge是经典德语习语，用身体疼痛比喻心理不适，生动形象。",
+      "thinking_pattern": "德语常用身体隐喻表达情感，Auge象征敏感和脆弱。",
+      "emotional_tone": "讽刺的抱怨",
+      "can_be_memorized": true,
+      "imitation_example": "Vielen Studenten scheint die aufgezwungene Hausaufgabe ein Dorn im Auge zu sein."
+    },
+    {
+      "sentence": "Dass ausgerechnet Meta mit Privatsphäre wirbt, entbehrt nicht einer gewissen Ironie.",
+      "type": "commentary",
+      "beauty_analysis": "entbehrt nicht einer gewissen Ironie是高级表达，用双重否定强调讽刺，语气优雅。",
+      "thinking_pattern": "德语喜欢用双重否定和抽象名词表达微妙批判，gewisse Ironie暗示不直接指责。",
+      "emotional_tone": "冷眼的讽刺",
+      "can_be_memorized": true,
+      "imitation_example": "Dass ausgerechnet der Lehrer mit Pünktlichkeit wirbt, entbehrt nicht einer gewissen Ironie."
+    },
+    {
+      "sentence": "Bei Künstlicher Intelligenz führt an Vertrauen kein Weg vorbei.",
+      "type": "conclusion",
+      "beauty_analysis": "kein Weg vorbei是德语习语，用空间隐喻强调必然性，简洁有力。",
+      "thinking_pattern": "德语用否定结构表达绝对肯定，kein Weg vorbei暗示不可回避。",
+      "emotional_tone": "坚定的断言",
+      "can_be_memorized": true,
+      "imitation_example": "Bei der Digitalisierung führt an Innovation kein Weg vorbei."
+    }
+  ],
+  "grammar_points": [
+    {
+      "point": "可分动词在从句中的位置",
+      "explanation": "可分动词如preisgeben在从句中应连写，例如：...die sie preisgeben（而不是geben preis）。",
+      "example": "Gegenüber KI-Chatbots geben manche Menschen ihre intimsten Gedanken preis. → ...dass manche Menschen ihre intimsten Gedanken preisgeben."
+    },
+    {
+      "point": "被动语态与werden",
+      "explanation": "wird ausgerollt是过程被动（Vorgangspassiv），强调动作的进行，而非状态。",
+      "example": "Der Modus wird in Wellen ausgerollt. (过程) vs. Der Modus ist ausgerollt. (状态)"
+    }
+  ],
+  "idioms": [
+    {
+      "idiom": "ein Dorn im Auge sein",
+      "meaning": "眼中钉，令人讨厌的人或事",
+      "context_sentence": "Vielen Whatsapp-Nutzern scheint der aufgezwungene Chat mit Meta AI eher ein Dorn im Auge zu sein.",
+      "origin": "源自圣经，比喻持续的痛苦或烦恼",
+      "usage_note": "常用于口语，结构为'jemandem ein Dorn im Auge sein'",
+      "equivalent_in_chinese": "眼中钉，肉中刺"
+    }
+  ],
+  "summary": {
+    "total_new_words": 10,
+    "total_highlighted": 4,
+    "article_difficulty_for_user": "中等偏难，包含B2级词汇和习语，但主题贴近生活，适合B1学习者挑战"
+  }
+}

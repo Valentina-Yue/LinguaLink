@@ -1,0 +1,776 @@
+{
+  "known_words": [
+    "der",
+    "die",
+    "das",
+    "und",
+    "oder",
+    "aber",
+    "sein",
+    "haben",
+    "werden",
+    "können",
+    "müssen",
+    "ich",
+    "du",
+    "er",
+    "sie",
+    "es",
+    "wir",
+    "ihr",
+    "nicht",
+    "auch",
+    "noch",
+    "schon",
+    "immer",
+    "in",
+    "an",
+    "auf",
+    "mit",
+    "von",
+    "zu",
+    "aus",
+    "ein",
+    "eine",
+    "einen",
+    "einem",
+    "einer",
+    "groß",
+    "klein",
+    "gut",
+    "schlecht",
+    "neu",
+    "alt",
+    "gehen",
+    "kommen",
+    "machen",
+    "sagen",
+    "sehen",
+    "heute",
+    "morgen",
+    "gestern",
+    "jetzt",
+    "dann"
+  ],
+  "learning_words": {
+    "der augenblick": {
+      "encounters": 2,
+      "first_seen": "2026-05-28",
+      "last_seen": "2026-05-28",
+      "mastery_level": 0.3,
+      "contexts": [
+        "Zeit-Artikel-2024-05-20",
+        "Spiegel-Essay-2024-06-01"
+      ],
+      "gender": "der",
+      "plural": "Augenblicke"
+    },
+    "duft": {
+      "encounters": 4,
+      "first_seen": "2026-05-28",
+      "last_seen": "2026-05-30",
+      "mastery_level": 0.6,
+      "contexts": [
+        "test_artikel"
+      ],
+      "gender": "der",
+      "plural": "Düfte"
+    },
+    "festhalten": {
+      "encounters": 2,
+      "first_seen": "2026-05-28",
+      "last_seen": "2026-05-28",
+      "mastery_level": 0.3,
+      "contexts": [
+        "test_artikel"
+      ]
+    },
+    "muster": {
+      "encounters": 3,
+      "first_seen": "2026-05-28",
+      "last_seen": "2026-05-29",
+      "mastery_level": 0.44999999999999996,
+      "contexts": [
+        "test_artikel"
+      ],
+      "gender": "das",
+      "plural": "Muster"
+    },
+    "tanzend": {
+      "encounters": 2,
+      "first_seen": "2026-05-28",
+      "last_seen": "2026-05-29",
+      "mastery_level": 0.3,
+      "contexts": [
+        "test_artikel"
+      ]
+    },
+    "erinnern": {
+      "encounters": 1,
+      "first_seen": "2026-05-28",
+      "last_seen": "2026-05-28",
+      "mastery_level": 0.15,
+      "contexts": [
+        "test_artikel"
+      ]
+    },
+    "kreativität": {
+      "encounters": 2,
+      "first_seen": "2026-05-28",
+      "last_seen": "2026-05-29",
+      "mastery_level": 0.3,
+      "contexts": [
+        "test_artikel"
+      ],
+      "gender": "die"
+    },
+    "entstehen": {
+      "encounters": 1,
+      "first_seen": "2026-05-28",
+      "last_seen": "2026-05-28",
+      "mastery_level": 0.15,
+      "contexts": [
+        "test_artikel"
+      ]
+    },
+    "alltag": {
+      "encounters": 2,
+      "first_seen": "2026-05-28",
+      "last_seen": "2026-05-29",
+      "mastery_level": 0.3,
+      "contexts": [
+        "test_artikel"
+      ],
+      "gender": "der"
+    },
+    "gegenwärtig": {
+      "encounters": 1,
+      "first_seen": "2026-05-28",
+      "last_seen": "2026-05-28",
+      "mastery_level": 0.15,
+      "contexts": [
+        "test_artikel"
+      ],
+      "gender": "das"
+    },
+    "zusammenhang": {
+      "encounters": 5,
+      "first_seen": "2026-05-28",
+      "last_seen": "2026-05-30",
+      "mastery_level": 0.75,
+      "contexts": [
+        "test_artikel2"
+      ],
+      "gender": "der",
+      "plural": "Zusammenhänge"
+    },
+    "gehirn": {
+      "encounters": 4,
+      "first_seen": "2026-05-28",
+      "last_seen": "2026-05-29",
+      "mastery_level": 0.6,
+      "contexts": [
+        "test_artikel"
+      ],
+      "gender": "das",
+      "plural": "Gehirne"
+    },
+    "quelle": {
+      "encounters": 1,
+      "first_seen": "2026-05-28",
+      "last_seen": "2026-05-28",
+      "mastery_level": 0.15,
+      "contexts": [
+        "test_artikel2"
+      ],
+      "gender": "die",
+      "plural": "Quellen"
+    },
+    "ständig": {
+      "encounters": 1,
+      "first_seen": "2026-05-29",
+      "last_seen": "2026-05-29",
+      "mastery_level": 0.15,
+      "contexts": [
+        "test_artikel"
+      ]
+    },
+    "stern": {
+      "encounters": 2,
+      "first_seen": "2026-05-29",
+      "last_seen": "2026-05-29",
+      "mastery_level": 0.3,
+      "contexts": [
+        "test_artikel"
+      ],
+      "gender": "der",
+      "plural": "Sterne"
+    },
+    "homöopathie": {
+      "encounters": 4,
+      "first_seen": "2026-05-30",
+      "last_seen": "2026-05-30",
+      "mastery_level": 0.6,
+      "contexts": [
+        "Homöopathie wirkt bei 9 von 10 Schwägerinnen eines alten Schulfreunds einer Bekannten"
+      ],
+      "gender": "die",
+      "plural": "Homöopathien"
+    },
+    "schwägerin": {
+      "encounters": 5,
+      "first_seen": "2026-05-30",
+      "last_seen": "2026-05-30",
+      "mastery_level": 0.75,
+      "contexts": [
+        "Homöopathie wirkt bei 9 von 10 Schwägerinnen eines alten Schulfreunds einer Bekannten"
+      ],
+      "gender": "die",
+      "plural": "Schwägerinnen"
+    },
+    "schulfreund": {
+      "encounters": 3,
+      "first_seen": "2026-05-30",
+      "last_seen": "2026-05-30",
+      "mastery_level": 0.44999999999999996,
+      "contexts": [
+        "Homöopathie wirkt bei 9 von 10 Schwägerinnen eines alten Schulfreunds einer Bekannten"
+      ],
+      "gender": "der",
+      "plural": "Schulfreunde"
+    },
+    "bekannte": {
+      "encounters": 5,
+      "first_seen": "2026-05-30",
+      "last_seen": "2026-05-30",
+      "mastery_level": 0.75,
+      "contexts": [
+        "Homöopathie wirkt bei 9 von 10 Schwägerinnen eines alten Schulfreunds einer Bekannten"
+      ],
+      "gender": "der",
+      "plural": "Bekannten"
+    },
+    "nachweisen": {
+      "encounters": 5,
+      "first_seen": "2026-05-30",
+      "last_seen": "2026-05-30",
+      "mastery_level": 0.75,
+      "contexts": [
+        "Homöopathie wirkt bei 9 von 10 Schwägerinnen eines alten Schulfreunds einer Bekannten"
+      ],
+      "gender": "-",
+      "plural": "-"
+    },
+    "wirksam": {
+      "encounters": 3,
+      "first_seen": "2026-05-30",
+      "last_seen": "2026-05-30",
+      "mastery_level": 0.44999999999999996,
+      "contexts": [
+        "Homöopathie wirkt bei 9 von 10 Schwägerinnen eines alten Schulfreunds einer Bekannten"
+      ],
+      "gender": "-",
+      "plural": "-"
+    },
+    "globuli": {
+      "encounters": 5,
+      "first_seen": "2026-05-30",
+      "last_seen": "2026-05-30",
+      "mastery_level": 0.75,
+      "contexts": [
+        "Homöopathie wirkt bei 9 von 10 Schwägerinnen eines alten Schulfreunds einer Bekannten"
+      ],
+      "gender": "die",
+      "plural": "Globuli"
+    },
+    "rohfassung": {
+      "encounters": 5,
+      "first_seen": "2026-05-30",
+      "last_seen": "2026-05-30",
+      "mastery_level": 0.75,
+      "contexts": [
+        "Homöopathie wirkt bei 9 von 10 Schwägerinnen eines alten Schulfreunds einer Bekannten"
+      ],
+      "gender": "die",
+      "plural": "Rohfassungen"
+    },
+    "schütteln": {
+      "encounters": 4,
+      "first_seen": "2026-05-30",
+      "last_seen": "2026-05-30",
+      "mastery_level": 0.6,
+      "contexts": [
+        "Homöopathie wirkt bei 9 von 10 Schwägerinnen eines alten Schulfreunds einer Bekannten"
+      ],
+      "gender": "-",
+      "plural": "-"
+    },
+    "cousine": {
+      "encounters": 2,
+      "first_seen": "2026-05-30",
+      "last_seen": "2026-05-30",
+      "mastery_level": 0.3,
+      "contexts": [
+        "Homöopathie wirkt bei 9 von 10 Schwägerinnen eines alten Schulfreunds einer Bekannten"
+      ],
+      "gender": "die",
+      "plural": "Cousinen"
+    },
+    "arbeitskollege": {
+      "encounters": 2,
+      "first_seen": "2026-05-30",
+      "last_seen": "2026-05-30",
+      "mastery_level": 0.3,
+      "contexts": [
+        "Homöopathie wirkt bei 9 von 10 Schwägerinnen eines alten Schulfreunds einer Bekannten"
+      ],
+      "gender": "der",
+      "plural": "Arbeitskollegen"
+    },
+    "geheim-chat": {
+      "encounters": 4,
+      "first_seen": "2026-05-30",
+      "last_seen": "2026-05-30",
+      "mastery_level": 0.6,
+      "contexts": [
+        "In diesem neuen Geheim-Chat bei Whatsapp können Sie Ihre Geheimnisse besprechen"
+      ],
+      "gender": "der",
+      "plural": "Geheim-Chats"
+    },
+    "preisgeben": {
+      "encounters": 4,
+      "first_seen": "2026-05-30",
+      "last_seen": "2026-05-30",
+      "mastery_level": 0.6,
+      "contexts": [
+        "In diesem neuen Geheim-Chat bei Whatsapp können Sie Ihre Geheimnisse besprechen"
+      ]
+    },
+    "dorn im auge": {
+      "encounters": 4,
+      "first_seen": "2026-05-30",
+      "last_seen": "2026-05-30",
+      "mastery_level": 0.6,
+      "contexts": [
+        "In diesem neuen Geheim-Chat bei Whatsapp können Sie Ihre Geheimnisse besprechen"
+      ],
+      "gender": "der",
+      "plural": "Dornen im Auge"
+    },
+    "gespräch unter vier augen": {
+      "encounters": 1,
+      "first_seen": "2026-05-30",
+      "last_seen": "2026-05-30",
+      "mastery_level": 0.15,
+      "contexts": [
+        "In diesem neuen Geheim-Chat bei Whatsapp können Sie Ihre Geheimnisse besprechen"
+      ],
+      "gender": "das",
+      "plural": "Gespräche unter vier Augen"
+    },
+    "ausrollen": {
+      "encounters": 5,
+      "first_seen": "2026-05-30",
+      "last_seen": "2026-05-30",
+      "mastery_level": 0.75,
+      "contexts": [
+        "In diesem neuen Geheim-Chat bei Whatsapp können Sie Ihre Geheimnisse besprechen"
+      ]
+    },
+    "abgeschirmt": {
+      "encounters": 1,
+      "first_seen": "2026-05-30",
+      "last_seen": "2026-05-30",
+      "mastery_level": 0.15,
+      "contexts": [
+        "In diesem neuen Geheim-Chat bei Whatsapp können Sie Ihre Geheimnisse besprechen"
+      ]
+    },
+    "privatsphäre": {
+      "encounters": 4,
+      "first_seen": "2026-05-30",
+      "last_seen": "2026-05-30",
+      "mastery_level": 0.6,
+      "contexts": [
+        "In diesem neuen Geheim-Chat bei Whatsapp können Sie Ihre Geheimnisse besprechen"
+      ],
+      "gender": "die",
+      "plural": "Privatsphären"
+    },
+    "inkognito-modus": {
+      "encounters": 2,
+      "first_seen": "2026-05-30",
+      "last_seen": "2026-05-30",
+      "mastery_level": 0.3,
+      "contexts": [
+        "In diesem neuen Geheim-Chat bei Whatsapp können Sie Ihre Geheimnisse besprechen"
+      ],
+      "gender": "der",
+      "plural": "Inkognito-Modi"
+    },
+    "ende-zu-ende-verschlüsselung": {
+      "encounters": 2,
+      "first_seen": "2026-05-30",
+      "last_seen": "2026-05-30",
+      "mastery_level": 0.3,
+      "contexts": [
+        "In diesem neuen Geheim-Chat bei Whatsapp können Sie Ihre Geheimnisse besprechen"
+      ],
+      "gender": "die",
+      "plural": "Ende-zu-Ende-Verschlüsselungen"
+    },
+    "aufweichen": {
+      "encounters": 1,
+      "first_seen": "2026-05-30",
+      "last_seen": "2026-05-30",
+      "mastery_level": 0.15,
+      "contexts": [
+        "In diesem neuen Geheim-Chat bei Whatsapp können Sie Ihre Geheimnisse besprechen"
+      ]
+    },
+    "ausräumen": {
+      "encounters": 2,
+      "first_seen": "2026-05-30",
+      "last_seen": "2026-05-30",
+      "mastery_level": 0.3,
+      "contexts": [
+        "In diesem neuen Geheim-Chat bei Whatsapp können Sie Ihre Geheimnisse besprechen"
+      ]
+    },
+    "konkurrent": {
+      "encounters": 2,
+      "first_seen": "2026-05-30",
+      "last_seen": "2026-05-30",
+      "mastery_level": 0.3,
+      "contexts": [
+        "In diesem neuen Geheim-Chat bei Whatsapp können Sie Ihre Geheimnisse besprechen"
+      ],
+      "gender": "der",
+      "plural": "Konkurrenten"
+    },
+    "gleichziehen": {
+      "encounters": 1,
+      "first_seen": "2026-05-30",
+      "last_seen": "2026-05-30",
+      "mastery_level": 0.15,
+      "contexts": [
+        "In diesem neuen Geheim-Chat bei Whatsapp können Sie Ihre Geheimnisse besprechen"
+      ]
+    },
+    "anbieter": {
+      "encounters": 1,
+      "first_seen": "2026-05-30",
+      "last_seen": "2026-05-30",
+      "mastery_level": 0.15,
+      "contexts": [
+        "In diesem neuen Geheim-Chat bei Whatsapp können Sie Ihre Geheimnisse besprechen"
+      ],
+      "gender": "der",
+      "plural": "Anbieter"
+    },
+    "werben": {
+      "encounters": 1,
+      "first_seen": "2026-05-30",
+      "last_seen": "2026-05-30",
+      "mastery_level": 0.15,
+      "contexts": [
+        "In diesem neuen Geheim-Chat bei Whatsapp können Sie Ihre Geheimnisse besprechen"
+      ]
+    },
+    "anfang": {
+      "encounters": 1,
+      "first_seen": "2026-05-30",
+      "last_seen": "2026-05-30",
+      "mastery_level": 0.15,
+      "contexts": [
+        "In diesem neuen Geheim-Chat bei Whatsapp können Sie Ihre Geheimnisse besprechen"
+      ],
+      "gender": "der",
+      "plural": "Anfänge"
+    },
+    "feature": {
+      "encounters": 1,
+      "first_seen": "2026-05-30",
+      "last_seen": "2026-05-30",
+      "mastery_level": 0.15,
+      "contexts": [
+        "In diesem neuen Geheim-Chat bei Whatsapp können Sie Ihre Geheimnisse besprechen"
+      ],
+      "gender": "das",
+      "plural": "Features"
+    },
+    "formulierungsvorschlag": {
+      "encounters": 1,
+      "first_seen": "2026-05-30",
+      "last_seen": "2026-05-30",
+      "mastery_level": 0.15,
+      "contexts": [
+        "In diesem neuen Geheim-Chat bei Whatsapp können Sie Ihre Geheimnisse besprechen"
+      ],
+      "gender": "der",
+      "plural": "Formulierungsvorschläge"
+    },
+    "ironie": {
+      "encounters": 4,
+      "first_seen": "2026-05-30",
+      "last_seen": "2026-05-30",
+      "mastery_level": 0.6,
+      "contexts": [
+        "In diesem neuen Geheim-Chat bei Whatsapp können Sie Ihre Geheimnisse besprechen"
+      ],
+      "gender": "die",
+      "plural": "Ironien"
+    },
+    "entbehren": {
+      "encounters": 2,
+      "first_seen": "2026-05-30",
+      "last_seen": "2026-05-30",
+      "mastery_level": 0.3,
+      "contexts": [
+        "In diesem neuen Geheim-Chat bei Whatsapp können Sie Ihre Geheimnisse besprechen"
+      ]
+    },
+    "einsicht": {
+      "encounters": 3,
+      "first_seen": "2026-05-30",
+      "last_seen": "2026-05-30",
+      "mastery_level": 0.44999999999999996,
+      "contexts": [
+        "In diesem neuen Geheim-Chat bei Whatsapp können Sie Ihre Geheimnisse besprechen"
+      ],
+      "gender": "die",
+      "plural": "Einsichten"
+    },
+    "großtante": {
+      "encounters": 1,
+      "first_seen": "2026-05-30",
+      "last_seen": "2026-05-30",
+      "mastery_level": 0.15,
+      "contexts": [
+        "Homöopathie wirkt bei 9 von 10 Schwägerinnen eines alten Schulfreunds einer Bekannten"
+      ],
+      "gender": "die",
+      "plural": "Großtanten"
+    },
+    "nachbar": {
+      "encounters": 1,
+      "first_seen": "2026-05-30",
+      "last_seen": "2026-05-30",
+      "mastery_level": 0.15,
+      "contexts": [
+        "Homöopathie wirkt bei 9 von 10 Schwägerinnen eines alten Schulfreunds einer Bekannten"
+      ],
+      "gender": "der",
+      "plural": "Nachbarn"
+    },
+    "bestätigen": {
+      "encounters": 1,
+      "first_seen": "2026-05-30",
+      "last_seen": "2026-05-30",
+      "mastery_level": 0.15,
+      "contexts": [
+        "Homöopathie wirkt bei 9 von 10 Schwägerinnen eines alten Schulfreunds einer Bekannten"
+      ]
+    },
+    "wiehern": {
+      "encounters": 1,
+      "first_seen": "2026-05-30",
+      "last_seen": "2026-05-30",
+      "mastery_level": 0.15,
+      "contexts": [
+        "Homöopathie wirkt bei 9 von 10 Schwägerinnen eines alten Schulfreunds einer Bekannten"
+      ]
+    },
+    "nicken": {
+      "encounters": 1,
+      "first_seen": "2026-05-30",
+      "last_seen": "2026-05-30",
+      "mastery_level": 0.15,
+      "contexts": [
+        "Homöopathie wirkt bei 9 von 10 Schwägerinnen eines alten Schulfreunds einer Bekannten"
+      ]
+    },
+    "einnahme": {
+      "encounters": 1,
+      "first_seen": "2026-05-30",
+      "last_seen": "2026-05-30",
+      "mastery_level": 0.15,
+      "contexts": [
+        "Homöopathie wirkt bei 9 von 10 Schwägerinnen eines alten Schulfreunds einer Bekannten"
+      ],
+      "gender": "die",
+      "plural": "Einnahmen"
+    },
+    "sack": {
+      "encounters": 1,
+      "first_seen": "2026-05-30",
+      "last_seen": "2026-05-30",
+      "mastery_level": 0.15,
+      "contexts": [
+        "Homöopathie wirkt bei 9 von 10 Schwägerinnen eines alten Schulfreunds einer Bekannten"
+      ],
+      "gender": "der",
+      "plural": "Säcke"
+    },
+    "zeitnah": {
+      "encounters": 1,
+      "first_seen": "2026-05-30",
+      "last_seen": "2026-05-30",
+      "mastery_level": 0.15,
+      "contexts": [
+        "Homöopathie wirkt bei 9 von 10 Schwägerinnen eines alten Schulfreunds einer Bekannten"
+      ]
+    },
+    "verlag": {
+      "encounters": 1,
+      "first_seen": "2026-05-30",
+      "last_seen": "2026-05-30",
+      "mastery_level": 0.15,
+      "contexts": [
+        "Homöopathie wirkt bei 9 von 10 Schwägerinnen eines alten Schulfreunds einer Bekannten"
+      ],
+      "gender": "der",
+      "plural": "Verlage"
+    },
+    "publizieren": {
+      "encounters": 1,
+      "first_seen": "2026-05-30",
+      "last_seen": "2026-05-30",
+      "mastery_level": 0.15,
+      "contexts": [
+        "Homöopathie wirkt bei 9 von 10 Schwägerinnen eines alten Schulfreunds einer Bekannten"
+      ]
+    },
+    "buchstabe": {
+      "encounters": 1,
+      "first_seen": "2026-05-30",
+      "last_seen": "2026-05-30",
+      "mastery_level": 0.15,
+      "contexts": [
+        "Homöopathie wirkt bei 9 von 10 Schwägerinnen eines alten Schulfreunds einer Bekannten"
+      ],
+      "gender": "der",
+      "plural": "Buchstaben"
+    },
+    "verteilen": {
+      "encounters": 1,
+      "first_seen": "2026-05-30",
+      "last_seen": "2026-05-30",
+      "mastery_level": 0.15,
+      "contexts": [
+        "Homöopathie wirkt bei 9 von 10 Schwägerinnen eines alten Schulfreunds einer Bekannten"
+      ]
+    },
+    "inhaltlich": {
+      "encounters": 1,
+      "first_seen": "2026-05-30",
+      "last_seen": "2026-05-30",
+      "mastery_level": 0.15,
+      "contexts": [
+        "Homöopathie wirkt bei 9 von 10 Schwägerinnen eines alten Schulfreunds einer Bekannten"
+      ]
+    },
+    "vertrauenerweckend": {
+      "encounters": 1,
+      "first_seen": "2026-05-30",
+      "last_seen": "2026-05-30",
+      "mastery_level": 0.15,
+      "contexts": [
+        "In diesem neuen Geheim-Chat bei Whatsapp können Sie Ihre Geheimnisse besprechen"
+      ]
+    },
+    "abschirmen": {
+      "encounters": 4,
+      "first_seen": "2026-05-30",
+      "last_seen": "2026-05-30",
+      "mastery_level": 0.6,
+      "contexts": [
+        "In diesem neuen Geheim-Chat bei Whatsapp können Sie Ihre Geheimnisse besprechen"
+      ]
+    },
+    "verblüffend": {
+      "encounters": 2,
+      "first_seen": "2026-05-30",
+      "last_seen": "2026-05-30",
+      "mastery_level": 0.3,
+      "contexts": [
+        "Homöopathie wirkt bei 9 von 10 Schwägerinnen eines alten Schulfreunds einer Bekannten"
+      ]
+    },
+    "kontext": {
+      "encounters": 1,
+      "first_seen": "2026-05-30",
+      "last_seen": "2026-05-30",
+      "mastery_level": 0.15,
+      "contexts": [
+        "In diesem neuen Geheim-Chat bei Whatsapp können Sie Ihre Geheimnisse besprechen"
+      ],
+      "gender": "der",
+      "plural": "Kontexte"
+    },
+    "konzern": {
+      "encounters": 1,
+      "first_seen": "2026-05-30",
+      "last_seen": "2026-05-30",
+      "mastery_level": 0.15,
+      "contexts": [
+        "In diesem neuen Geheim-Chat bei Whatsapp können Sie Ihre Geheimnisse besprechen"
+      ],
+      "gender": "der",
+      "plural": "Konzerne"
+    },
+    "sitzung": {
+      "encounters": 1,
+      "first_seen": "2026-05-30",
+      "last_seen": "2026-05-30",
+      "mastery_level": 0.15,
+      "contexts": [
+        "In diesem neuen Geheim-Chat bei Whatsapp können Sie Ihre Geheimnisse besprechen"
+      ],
+      "gender": "die",
+      "plural": "Sitzungen"
+    },
+    "verschlüsselung": {
+      "encounters": 1,
+      "first_seen": "2026-05-30",
+      "last_seen": "2026-05-30",
+      "mastery_level": 0.15,
+      "contexts": [
+        "In diesem neuen Geheim-Chat bei Whatsapp können Sie Ihre Geheimnisse besprechen"
+      ],
+      "gender": "die",
+      "plural": "Verschlüsselungen"
+    }
+  },
+  "mastered_words": [
+    "augenblick",
+    "innehalten",
+    "gebären",
+    "flüchtig",
+    "wertschätzen",
+    "dimension",
+    "herausforderung",
+    "einzigartigkeit",
+    "übersehen",
+    "achtsam",
+    "gegenwärtige",
+    "rascheln",
+    "wunder",
+    "offenbaren",
+    "sich offenbaren",
+    "verweilen",
+    "strömung",
+    "errungen",
+    "gewebe",
+    "fülle",
+    "magie",
+    "hektisch",
+    "lebenswert",
+    "chaos",
+    "herbstwind",
+    "unordnung",
+    "erkenntnis"
+  ],
+  "total_unique_words": 94
+}

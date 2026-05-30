@@ -1,0 +1,48 @@
+{
+  "user_id": "learner_001",
+  "language": "german",
+  "native_language": "chinese",
+  "cefr_level": "B1",
+  "estimated_vocabulary": 4000,
+  "mastered_grammar": [
+    "present_tense",
+    "perfect_tense",
+    "modal_verbs",
+    "accusative_case",
+    "dative_case",
+    "main_clause_word_order",
+    "adjective_endings_basic"
+  ],
+  "blind_spots": [
+    "subordinate_clause_word_order",
+    "genitive_case",
+    "passive_voice",
+    "konjunktiv_II",
+    "prepositions_with_case",
+    "separable_verbs",
+    "adjective_endings_complex",
+    "relative_pronouns"
+  ],
+  "preferences": {
+    "favorite_sentence_types": [
+      "metaphor",
+      "idiom",
+      "elegant_expression",
+      "colloquial_phrase",
+      "quotation"
+    ],
+    "annotation_language": "mixed",
+    "show_etymology": true,
+    "show_pronunciation": true,
+    "show_gender": true,
+    "show_plural": true
+  },
+  "learning_goals": [
+    "read_literature",
+    "understand_news",
+    "daily_conversation",
+    "academic_german"
+  ],
+  "created_at": "2026-05-28T11:16:00.655354",
+  "last_updated": "2026-05-30T17:35:53.709705"
+}
